@@ -1,0 +1,24 @@
+{
+  "commits": [
+    {
+      "sha": "0453cedc6c2d7f0ac994718f2e9f23492eeda6d6",
+      "name": "final_version"
+    },
+    {
+      "sha": "d9f81f494630f993ac2631b8d78b657904ee24be",
+      "name": "Advanced Animation"
+    },
+    {
+      "sha": "2b55f5151f255f3ad9b22f08c904c546fa7251de",
+      "name": "Noise Experiment"
+    },
+    {
+      "sha": "04a79588a236a4fd407aaf973171190c56c1d167",
+      "name": "Basic Animation"
+    },
+    {
+      "sha": "e1b02af26f1c6a331dcbb1d7b034fe1b5b257818",
+      "name": "sketch"
+    }
+ ]
+}
